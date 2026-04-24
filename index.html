@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Mila! 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti-canvas"></canvas>
+  <main class="main-card card">
+
+    <div class="greeting-tag" id="greeting-tag">Good morning, Mila!</div>
+    <h1 class="headline">Happy Birthday,<br><em>Mila!</em> 🎉</h1>
+    <p class="sub" id="date-sub"></p>
+
+    <div class="divider"></div>
+
+    <section class="cake-section">
+      <p class="cake-hint">Click the cake to light every candle</p>
+
+      <button class="cake-btn" id="cake-btn" aria-label="Click the birthday cake">
+        <span class="cake-emoji" id="cake-emoji">🎂</span>
+        <span class="cake-btn-label" id="cake-btn-label">Tap to celebrate</span>
+      </button>
+
+      <div class="progress-row">
+        <div class="candles-track" id="candles-track"></div>
+        <p class="progress-label">
+          <span id="click-count">0</span> / 23 candles lit
+        </p>
+      </div>
+
+      <div class="reveal-card" id="reveal-card">
+        <span class="reveal-emoji">🥳</span>
+        <h2 class="reveal-title">You're amazing, Mila!</h2>
+        <p class="reveal-message">
+          23 years of a heart that gives, a soul that shines. <br>
+          Keep spreading kindness wherever you go —
+          because a life full of love and grace
+          is the greatest blessing of all. 
+        </p>
+        <button class="show-quote-btn" id="show-quote-btn">
+          ✨ Read your quote
+        </button>
+      </div>
+
+      <button class="reset-btn" id="reset-btn">↺ Reset candles</button>
+    </section>
+
+  </main>
+
+  <p class="footer">Hosted on GitHub Pages</p>
+
+  <div class="quote-overlay" id="quote-overlay" role="dialog" aria-modal="true" aria-label="Birthday quote">
+    <div class="quote-modal card">
+      <button class="quote-close" id="quote-close" aria-label="Close quote">✕</button>
+      <div class="quote-icon">✦</div>
+      <p class="quote-text" id="quote-text"></p>
+      <p class="quote-author" id="quote-author"></p>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
